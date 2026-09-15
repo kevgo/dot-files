@@ -94,9 +94,6 @@ SmartSetMaster*
 Microsoft
 teams
 
-# midnight commander
-mc/
-
 # mrt
 mrt.json
 
@@ -124,8 +121,8 @@ nextjs-nodejs/
 nvim/
 pulse/
 
-# Ory
-gatsby/
+# Podman
+containers/
 
 # RClone
 rclone/

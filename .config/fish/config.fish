@@ -417,6 +417,37 @@ alias v nvim
 
 if test -d /users/k0g0kip
 
+  # PROXY
+  
+  # Setup a proxy for homebrew to work when on VPN/Eagle.
+  set -g httpProxyServer http://sysproxy.wal-mart.com:8080
+  set -g httpsProxyServer $httpProxyServer
+  set -g noProxy "127/24, *.local, 169.254/16, *.wal-mart.com, wamnetNAD, *.walmart.com, wmlink, *.walmartlabs.com, .jet.network, .notjet.net,walmart.com, wal-mart.com, .wal-mart.com, .walmart.com, *.wal-mart.com, *.walmart.com, localhost, wmlink, *.jet.com, *.jet.network, *.notjet.net, *.walmart.net, .walmart.net, *.kepler.pw, .kepler.pw"
+
+  function proxyon
+      set -gx ALL_PROXY   $httpProxyServer
+      set -gx all_proxy   $httpProxyServer
+      set -gx http_proxy  $httpProxyServer
+      set -gx https_proxy $httpsProxyServer
+      set -gx HTTP_PROXY  $httpProxyServer
+      set -gx HTTPS_PROXY $httpsProxyServer
+      set -gx no_proxy    $noProxy
+      set -gx NO_PROXY    $noProxy
+      echo "Using proxy $httpProxyServer"
+  end
+
+  function proxyoff
+      set -e ALL_PROXY
+      set -e all_proxy
+      set -e http_proxy
+      set -e https_proxy
+      set -e HTTP_PROXY
+      set -e HTTPS_PROXY
+      set -e no_proxy
+      set -e NO_PROXY
+      echo "Not using proxy"
+  end
+
   # CODE PUPPY
 
   function code-puppy
