@@ -468,9 +468,9 @@ if test -d /users/k0g0kip
     set -x PATH $PATH /Users/k0g0kip/bin_walmart/apache-maven-3.9.10/bin
   end
 
-  if test -d /Library/Java/JavaVirtualMachines/zulu-21.jdk
-    set -x PATH $PATH /Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home
-    set -x JAVA_HOME /Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home
+  if test -d /Library/Java/JavaVirtualMachines/zulu-25.jdk
+    set -x PATH $PATH /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home
+    set -x JAVA_HOME /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home
   end
 
   if test -d /Applications/IntelliJ\ IDEA.app
