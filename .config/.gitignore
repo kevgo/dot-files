@@ -100,6 +100,9 @@ mrt.json
 # Netlify
 netlify/
 
+# Nushell
+nushell
+
 # Ubuntu Unity
 compiz-1/
 config-kupfer*
