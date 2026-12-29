@@ -8,7 +8,7 @@ Installer: https://fedora-asahi-remix.org
 localectl set-keymap dvorak
 ```
 
-#### Only charge the battery to 80% ([source](https://social.treehouse.systems/@AsahiLinux/110560192550506827):
+#### Only charge the battery to 80% ([source](https://social.treehouse.systems/@AsahiLinux/110560192550506827)):
 
 Install tlp: https://linrunner.de/tlp/installation/fedora.html
 
