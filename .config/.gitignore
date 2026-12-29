@@ -69,6 +69,10 @@ yarn
 yelp
 zoomus.conf
 
+# Firefox
+
+mozilla/
+
 # Fish
 fish/fish_history
 fish/fishd.*

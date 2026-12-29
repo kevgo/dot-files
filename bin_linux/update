@@ -1,0 +1,7 @@
+flatpak update -y
+flatpak uninstall --unused
+sudo fwupdmgr refresh --force 
+sudo fwupdmgr update
+sudo dnf upgrade --offline
+
+sudo dnf offline reboot
