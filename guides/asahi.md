@@ -117,6 +117,25 @@ sudo grubby --update-kernel=ALL --args="hid_apple.fnmode=2"
 sudo grubby --update-kernel=ALL --args=apple_dcp.show_notch=1
 ```
 
+If that doesn't work:
+
+```
+sudo nvim /etc/default/grub
+```
+
+Find the GRUB_CMDLINE_LINUX_DEFAULT line and append apple_dcp.show_notch=1 inside the quotes.
+Keep whatever existing flags you already have in that line and simply add apple_dcp.show_notch=1 at the end.
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash apple_dcp.show_notch=1"
+```
+
+Regenerate the GRUB configuration and reboot:
+
+```
+sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+```
+
 Move the clock to the right:
 
 https://extensions.gnome.org/extension/2/move-clock
