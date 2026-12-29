@@ -83,16 +83,8 @@ sudo grubby --update-kernel=ALL --args="hid_apple.fnmode=2"
 
 #### remap the right option key to forward-delete
 
-1. install `keyd`:
+1. install [keyd](https://copr.fedorainfracloud.org/coprs/fmonteghetti/keyd):
 
-   ```
-   sudo dnf install keyd
-   ```
-   if that fails:
-
-   ```
-   dnf copr enable fmonteghetti/keyd
-   ```
 2. ```
    sudo mkdir /etc/keyd
    ```
